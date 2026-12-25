@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content = saved ?? "dark";
+    } catch {
+      document.querySelector('meta[name="color-scheme"]').content = "dark";
+    }
+  </script>
+  <title>Nimesh Nethsara — AI/ML, Computer Vision &amp; Embedded Engineer</title>
+  <meta name="description" content="Portfolio & printable CV of Gamage Nimesh Nethsara — Software Engineer (AI/ML & Computer Vision) with 3+ years experience building production ANPR, Face Recognition, FastAPI backends, Agentic AI, and PCB hardware.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">
+        <img class="brand-logo logo-for-dark" src="assets/logo-light.png" alt="NN logo">
+        <img class="brand-logo logo-for-light" src="assets/logo-dark.png" alt="NN logo">
+        <span class="brand-name">GAMAGE NIMESH NETHSARA</span>
+        <span class="brand-role">/ SOFTWARE ENGINEER (AI/ML)</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#demos">Live Demos</a>
+        <a href="#projects">Projects (10)</a>
+        <a href="#deployments">Deployments</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="cv.html">Printable CV</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-sm theme-toggle" data-theme-toggle aria-label="Toggle light or dark theme">
+          <span class="icon-to-dark">Dark</span>
+          <span class="icon-to-light">Light</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="cv.html">View CV / PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Executive Hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Available Remote · Freelance &amp; Full-Time Roles</span>
+            <h1>Practical <span class="accent">AI,</span> Computer Vision &amp;<br><span class="accent">Embedded Systems.</span></h1>
+            <p class="hero-lead">
+              I am <strong>Gamage Nimesh Nethsara</strong>, a Software Engineer (AI/ML) with <span class="lead-accent">3+ years</span> of combined
+              software and hardware experience. I build <span class="lead-accent">real-time computer vision</span> deployed across enterprise
+              sites, clean-architecture <span class="lead-accent">Python/FastAPI backends, multi-agent AI systems</span>, and custom
+              <span class="lead-accent">multi-layer PCB hardware</span>.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#demos">
+                <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                Watch 6 Live Demos
+              </a>
+              <a class="btn btn-amber-outline" href="#projects">
+                <svg class="btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Browse 10 Projects (2022–2026)
+              </a>
+              <a class="btn" href="cv.html">
+                <svg class="btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Open Printable CV
+              </a>
+            </div>
+            <div class="hero-contact-chips">
+              <span class="contact-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Maharagama, Sri Lanka
+              </span>
+              <a class="contact-chip" href="mailto:nimeshnethsaraofficial@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                nimeshnethsaraofficial@gmail.com
+              </a>
+              <a class="contact-chip" href="tel:+94782066082">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +94 78 206 6082
+              </a>
+              <a class="contact-chip" href="https://github.com/NimeshNethsara" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                GitHub
+              </a>
+              <a class="contact-chip" href="https://www.linkedin.com/in/nimeshnethsaraofficial1" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <div class="portrait-hero">
+            <div class="portrait-frame">
+              <div class="portrait-inner">
+                <span class="portrait-tag">SOFTWARE ENGINEER · AI/ML &amp; COMPUTER VISION</span>
+                <span class="portrait-corner portrait-corner-tr" aria-hidden="true"></span>
+                <span class="portrait-corner portrait-corner-bl" aria-hidden="true"></span>
+                <img class="portrait-cutout" src="assets/avatar-cutout.png" alt="Portrait of Gamage Nimesh Nethsara">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="cap-kicker">Core Expertise &amp; Capabilities</p>
+        <div class="cap-grid" aria-label="Core Engineering Capabilities">
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              <h3>Computer Vision Systems</h3>
+            </div>
+            <p>Real-time detection, tracking, custom in-house OCR &amp; high-scale 1:N recognition</p>
+            <div class="cap-tags"><span>YOLO</span><span>In-House OCR</span><span>1:N</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+              <h3>Model Optimization &amp; Quantization</h3>
+            </div>
+            <p>INT8, OpenVINO, ONNX Runtime &amp; NCNN acceleration for CPU-only hardware</p>
+            <div class="cap-tags"><span>INT8</span><span>OpenVINO</span><span>ONNX</span><span>NCNN</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              <h3>Edge AI Engineering</h3>
+            </div>
+            <p>Low-RAM multi-camera deployments on Raspberry Pi 5, ARM64 &amp; Intel NUC</p>
+            <div class="cap-tags"><span>Raspberry Pi 5</span><span>ARM64</span><span>Intel NUC</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 11 15.2M15.5 7.5 13 15.2M9 6h6"/></svg>
+              <h3>Agentic AI &amp; Multi-Agent Systems</h3>
+            </div>
+            <p>LangGraph, RAG pipelines, tool calling &amp; async WhatsApp workflows</p>
+            <div class="cap-tags"><span>LangGraph</span><span>RAG</span><span>Workflows</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              <h3>Model Fine-Tuning &amp; Datasets</h3>
+            </div>
+            <p>Custom PyTorch training, LLM fine-tuning &amp; 50K+ curated datasets</p>
+            <div class="cap-tags"><span>PyTorch</span><span>LLM Fine-Tuning</span><span>50K+ Datasets</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              <h3>Backend System Architecture</h3>
+            </div>
+            <p>Hexagonal FastAPI, PostgreSQL pgvector, SQLite WAL outbox &amp; WebSockets</p>
+            <div class="cap-tags"><span>FastAPI</span><span>PostgreSQL</span><span>WebSockets</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="1.5"/><circle cx="16" cy="16" r="1.5"/><path d="M9.5 8H14v4M8 9.5V16h6.5"/></svg>
+              <h3>IoT, Embedded &amp; PCB Design</h3>
+            </div>
+            <p>Altium &amp; EAGLE multi-layer PCBs, ESP32-S2, 4G LTE/GNSS &amp; RS-232/RS-485</p>
+            <div class="cap-tags"><span>Altium</span><span>EAGLE</span><span>ESP32-S2</span><span>PCB</span></div>
+          </div>
+          <div class="cap-item">
+            <div class="cap-head">
+              <svg class="cap-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+              <h3>AI-Augmented Senior SDLC</h3>
+            </div>
+            <p>First-principles engineering + disciplined coding-agent CI/CD &amp; testing</p>
+            <div class="cap-tags"><span>CI/CD</span><span>pytest</span><span>SDLC</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Live Showcase Demos (4 MP4 + 2 LinkedIn Embeds) -->
+    <section class="section" id="demos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Video Showcases</p>
+            <h2>Real Systems in Action</h2>
+            <p class="section-sub">
+              Six live demonstrations ordered by priority — four narrated system showcases plus two embedded
+              real-time gesture-control previews.
+            </p>
+          </div>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-top"><span>#1 · COMPUTER VISION · EDGE AI</span><strong>2024–2025 · 6:52</strong></div>
+            <video controls preload="metadata" poster="assets/anpr_preview.gif">
+              <source src="assets/anpr_full_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-body">
+              <h3>Edge Multi-Camera ANPR Platform</h3>
+              <p>
+                Scalable multi-location, multi-gate dashboard, ROI hot reload, clean vehicle runs, parallel live footage
+                from Havelock City &amp; Shangri-La / OGF, 100% custom in-house OCR (50,000+ images, zero 3rd-party API), and system architecture.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">Multi-Location · In-House OCR · 10+ Sites</span>
+                <a class="btn btn-sm" href="assets/anpr_full_showcase.mp4" target="_blank" rel="noopener">Open Full Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-top"><span>#2 · EDGE-TO-CLOUD AI</span><strong>2026 · 5:46</strong></div>
+            <video controls preload="metadata" poster="assets/facerec_preview.gif">
+              <source src="assets/facerec_full_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-body">
+              <h3>Edge-to-Cloud 1:N Face Recognition</h3>
+              <p>
+                Full identity lifecycle (unrecognized tracking, repeat ID correlation, quality gating, 1-click enrollment,
+                live match verification) architected for 100,000+ faces at &lt;20 ms lookup.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">FastAPI · pgvector · React 19</span>
+                <a class="btn btn-sm" href="assets/facerec_full_showcase.mp4" target="_blank" rel="noopener">Open Full Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-top"><span>#3 · TRAFFIC ANALYTICS</span><strong>2025 · 4:23</strong></div>
+            <video controls preload="metadata" poster="assets/speedrec_preview.gif">
+              <source src="assets/speedrec_full_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-body">
+              <h3>Vehicle Speed Estimation &amp; Live ANPR</h3>
+              <p>
+                Real-world roadside camera stream paired with a live web dashboard showing calibrated speed zones,
+                vehicle crops, plate reads, km/h telemetry, and OpenVINO architecture.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">YOLO11 · OpenVINO · SQLite</span>
+                <a class="btn btn-sm" href="assets/speedrec_full_showcase.mp4" target="_blank" rel="noopener">Open Full Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-top"><span>#4 · EMBEDDED AI + MOBILE</span><strong>2025 · 3:50</strong></div>
+            <video controls preload="metadata" poster="assets/caremate_preview.gif">
+              <source src="assets/caremate_full_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-body">
+              <h3>CareMate AI — Pi 5 Family Care Appliance</h3>
+              <p>
+                Custom Raspberry Pi 5 hardware appliance, live room tracking &amp; action recognition captures,
+                INT8 benchmarks, parallel acoustic safety alerts, and React Native &lt;2s push notifications.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">Pi 5 · 35 ms INT8 · Expo</span>
+                <a class="btn btn-sm" href="assets/caremate_full_showcase.mp4" target="_blank" rel="noopener">Open Full Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-top"><span>#7 · COMPUTER VISION · HCI</span><strong>2023 · LIVE POST</strong></div>
+            <iframe class="embed-preview" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7143164160070025218?compact=1" loading="lazy" allowfullscreen title="AI Virtual PC Gesture Controller Demo"></iframe>
+            <div class="video-body">
+              <h3>AI Virtual PC Gesture Controller</h3>
+              <p>
+                Touchless webcam desktop control translating 21-point hand landmarks into smooth cursor movement,
+                clicks, scrolling, and OS shortcuts on standard CPU hardware.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">Python · OpenCV · OS Control</span>
+                <a class="btn btn-sm" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7143164160070025218/" target="_blank" rel="noopener">Open on LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-top"><span>#7 · COMPUTER VISION · GAMING</span><strong>2023 · LIVE POST</strong></div>
+            <iframe class="embed-preview" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7148663732254953473?compact=1" loading="lazy" allowfullscreen title="AI Gesture Game Controller Demo"></iframe>
+            <div class="video-body">
+              <h3>AI Gesture Game Controller</h3>
+              <p>
+                Low-latency motion game input engine mapping directional hand poses and action gestures directly
+                into customizable real-time keyboard and game controls.
+              </p>
+              <div class="video-foot">
+                <span class="video-meta-note">Python · OpenCV · Low-Latency</span>
+                <a class="btn btn-sm" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7148663732254953473/" target="_blank" rel="noopener">Open on LinkedIn</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 10 Case Studies (2022–2026) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Complete Portfolio · 2022–2026</p>
+            <h2>Engineering Projects &amp; Hardware Builds</h2>
+            <p class="section-sub">
+              Click any project to inspect the engineering problem, architecture flow, technical decisions,
+              and sanitized visual renders (no proprietary source code, schematics, BOMs, or Gerber files disclosed).
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="All" aria-pressed="true">All (10)</button>
+            <button type="button" class="filter-btn" data-filter="Computer Vision" aria-pressed="false">Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="Embedded & PCB" aria-pressed="false">Embedded &amp; PCB</button>
+            <button type="button" class="filter-btn" data-filter="Agentic AI" aria-pressed="false">Agentic AI</button>
+            <button type="button" class="filter-btn" data-filter="3D Automation" aria-pressed="false">3D Automation</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Live Deployments -->
+    <section class="section" id="deployments">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Proven in Production · Sri Lanka</p>
+            <h2>Live ANPR Deployment Footprint</h2>
+            <p class="section-sub">
+              Actively running ticketless parking and vehicle recognition across major malls, luxury hotels,
+              hospitals, corporate office towers, and national landmarks.
+            </p>
+          </div>
+        </div>
+        <div class="sites-grid" id="sites-grid"></div>
+      </div>
+    </section>
+
+    <!-- Career Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Career &amp; Academics</p>
+            <h2>Experience, Education &amp; Memberships</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="panel-box">
+            <h3>Work Experience</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <span class="tl-date">FEB 2024 – PRESENT</span>
+                <h4>Software Engineer — AI &amp; Computer Vision</h4>
+                <div class="tl-org">E-Logic Lanka Pvt Ltd · Nugegoda, Sri Lanka</div>
+                <ul>
+                  <li>Architected and deployed scalable multi-location, multi-camera ANPR systems across 10+ major Sri Lankan sites (Shangri-La / OGF, Havelock City, CCC, Lotus Tower, leading hospitals).</li>
+                  <li>Built a 100% custom in-house OCR engine (50,000+ labeled plate images, zero 3rd-party APIs) with quantized OpenVINO INT8 / NCNN pipelines benchmarked at ~600–790 MB RAM per 4-camera edge node.</li>
+                  <li>Designed an offline-first Edge-to-Cloud 1:N Face Recognition platform (FastAPI, PostgreSQL <code>pgvector</code>, React 19) engineered for 100,000+ individual faces at &lt;20 ms target lookup.</li>
+                  <li>Standardized testing and code quality across services using <code>pytest</code>, <code>mypy</code>, <code>ruff</code>, <code>import-linter</code>, and Docker Compose.</li>
+                </ul>
+              </div>
+              <div class="tl-item">
+                <span class="tl-date">FEB 2023 – FEB 2024</span>
+                <h4>Trainee Electronic Engineer</h4>
+                <div class="tl-org">Aptinex Pvt Ltd · Colombo, Sri Lanka</div>
+                <ul>
+                  <li>Designed multi-layer industrial PCBs in Altium Designer and EAGLE, iterating across hardware revisions from schematic through manufacturing verification.</li>
+                  <li>Delivered a dual-mode Bluetooth cable-replacement serial transceiver (RN4678 BLE 5.0 / Classic SPP, MAX3232 RS-232, FT232 USB-UART) with selectable 5V→3.3V regulation.</li>
+                  <li>Architected an outdoor ESP32-S2 &amp; 4G LTE/GNSS air-quality telemetry PCB featuring dual PM2.5 sensors, BME688, RS-485, RTC, and isolated AC/DC power rails.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-box">
+            <h3>Education &amp; Memberships</h3>
+            <div class="edu-item">
+              <span class="tl-date">GRADUATED 2026</span>
+              <h4>B.Sc. (External) in Electronic &amp; Automation Technologies</h4>
+              <p>University of Colombo, Sri Lanka</p>
+            </div>
+            <div class="edu-item">
+              <span class="tl-date">GRADUATED 2024</span>
+              <h4>NDT Electronic &amp; Telecommunication Engineering</h4>
+              <p>University of Moratuwa, Sri Lanka</p>
+            </div>
+            <div class="edu-item">
+              <span class="tl-date">PROFESSIONAL MEMBERSHIPS</span>
+              <h4>Associate Member (AMIIESL)</h4>
+              <p>Institution of Incorporated Engineers, Sri Lanka</p>
+              <h4 style="margin-top:0.65rem;">ECSL Member</h4>
+              <p>Engineering Council, Sri Lanka</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Matrix -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Core Capabilities</p>
+            <h2>Technical Stack at a Glance</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Computer Vision &amp; Edge AI</h3>
+            <ul>
+              <li>Real-Time Multi-Camera Video &amp; Stream Analytics</li>
+              <li>PyTorch, OpenCV, YOLO (v8/v11), ByteTrack &amp; OC-SORT</li>
+              <li>Custom Dataset Engineering, Model Training &amp; OCR</li>
+              <li>Edge Quantization: OpenVINO INT8, ONNX Runtime, NCNN &amp; Edge TPUs</li>
+              <li>High-Scale 1:N Vector Recognition (<code>pgvector</code>) &amp; Human Action Recognition (LSTM / Pose)</li>
+              <li>Low-RAM Deployment on Raspberry Pi 5, ARM64 &amp; Intel NUC</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Agentic AI &amp; LLM Systems</h3>
+            <ul>
+              <li>Multi-Agent Orchestration: LangGraph &amp; LangChain</li>
+              <li>RAG Pipelines, Embeddings &amp; Semantic Vector Search</li>
+              <li>Tool Calling, Structured Outputs &amp; Autonomous Workflows</li>
+              <li>Meta WhatsApp Cloud API Async SDKs &amp; n8n Automation</li>
+              <li>Open-Source Models (Hugging Face) &amp; LLM Fine-Tuning</li>
+              <li>Webhook Fast-ACK, Debouncing &amp; Rate/Billing Guardrails</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Python Backend &amp; Cloud</h3>
+            <ul>
+              <li>Python (3.10–3.12), FastAPI, Pydantic v2, Flask &amp; Django</li>
+              <li>Hexagonal &amp; Layered Clean Architecture (<code>import-linter</code>)</li>
+              <li>PostgreSQL (<code>pgvector</code>), MySQL &amp; SQLite (WAL / Outbox)</li>
+              <li>REST APIs, WebSockets, Async I/O (<code>httpx</code>) &amp; JWT/API-Key Auth</li>
+              <li>Docker, Docker Compose, Linux Servers, AWS &amp; Azure</li>
+              <li>Automated CI/CD with <code>pytest</code>, <code>mypy</code> &amp; <code>ruff</code></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Embedded, PCB &amp; Frontend</h3>
+            <ul>
+              <li>C, C++, SQL, Mojo &amp; Embedded Firmware Engineering</li>
+              <li>Multi-Layer PCB Design: Altium Designer, EAGLE &amp; EasyEDA</li>
+              <li>Raspberry Pi, ESP32-S2, Arduino &amp; Hardware Bring-Up</li>
+              <li>Industrial Buses: RS-232, RS-485, 4G LTE/GNSS &amp; BLE 5.0</li>
+              <li>React 19, TypeScript, Vite &amp; React Native (Expo)</li>
+              <li>IP Camera SDK Integration &amp; Field Commissioning</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="workflow-banner">
+          <div>
+            <p class="section-kicker" style="margin-bottom:0.2rem;">Senior Engineering Discipline</p>
+            <h3>AI-Augmented Development — With Full First-Principles Mastery</h3>
+            <p>
+              Built to deliver reliably in <strong>either mode</strong>: writing and debugging complex systems completely
+              by hand without AI agents, or orchestrating AI coding agents under strict senior-engineer governance — never blind vibe coding.
+            </p>
+            <div class="dual-mode">
+              <div class="mode-box">
+                <strong>Without AI Coding Agents</strong>
+                Independently designs, writes, optimizes, and debugs Python, C/C++, CV pipelines, SQL &amp; APIs from scratch.
+              </div>
+              <div class="mode-box amber">
+                <strong>With AI Coding Agents</strong>
+                Directs agents via specs, tight context budgets, diffs &amp; automated gates for high-velocity, maintainable delivery.
+              </div>
+            </div>
+          </div>
+          <ul class="workflow-points">
+            <li>
+              <strong>Spec-Driven &amp; Context-Engineered</strong>
+              Structured specs, scoped repo maps, and token-efficient context control keep changes precise and maintainable.
+            </li>
+            <li>
+              <strong>Git, GitHub &amp; CI/CD Pipelines</strong>
+              Clean atomic commits, PR reviews, GitHub Actions, Dockerized builds, and automated release gates.
+            </li>
+            <li>
+              <strong>Deterministic Verification</strong>
+              Boundary TDD with <code>pytest</code> &amp; Vitest, strict <code>mypy</code>, <code>ruff</code>, and <code>import-linter</code> layer enforcement.
+            </li>
+            <li>
+              <strong>Zero Unreviewed Code</strong>
+              Full human architectural ownership, security checks, and root-cause debugging before any merge or deploy.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Let&rsquo;s build reliable software, AI, or hardware together.</h2>
+            <p>
+              Available for focused freelance milestones, end-to-end AI &amp; backend delivery, edge optimization,
+              and full-time Software Engineer (AI/ML) opportunities worldwide.
+            </p>
+          </div>
+          <div class="hero-cta" style="margin:0;">
+            <a class="btn btn-primary" href="mailto:nimeshnethsaraofficial@gmail.com">Email Me</a>
+            <a class="btn" href="tel:+94782066082">+94 78 206 6082</a>
+            <a class="btn" href="cv.html">View CV</a>
+            <a class="btn btn-amber-outline" href="CV_Gamage_Nimesh_Nethsara.pdf" download>Download PDF CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <img class="logo-for-dark" src="assets/logo-light.png" alt="NN logo">
+        <img class="logo-for-light" src="assets/logo-dark.png" alt="NN logo">
+        <span>&copy; 2026 Gamage Nimesh Nethsara · AMIIESL · ECSL</span>
+      </div>
+      <span>Maharagama, Sri Lanka · nimeshnethsaraofficial@gmail.com</span>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Case Studies & PCB Galleries -->
+  <dialog id="case-study-dialog" closedby="any" aria-labelledby="cs-title">
+    <div class="modal-head">
+      <div>
+        <div class="modal-badges">
+          <span class="badge" id="cs-category">Category</span>
+          <span class="badge" id="cs-year">Year</span>
+          <span class="badge badge-green" id="cs-scope">Scope</span>
+        </div>
+        <h1 id="cs-title">Project Title</h1>
+        <p class="modal-role" id="cs-role"></p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-sm" autofocus aria-label="Close project details">✕ Close</button>
+      </form>
+    </div>
+    <div class="modal-body" id="cs-body"></div>
+  </dialog>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

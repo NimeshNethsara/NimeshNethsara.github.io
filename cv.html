@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content = saved ?? "light";
+    } catch {
+      document.querySelector('meta[name="color-scheme"]').content = "light";
+    }
+  </script>
+  <title>CV — Gamage Nimesh Nethsara | AI/ML &amp; Computer Vision Engineer</title>
+  <meta name="description" content="Printable 3-Page A4 CV of Gamage Nimesh Nethsara — Software Engineer (AI/ML & Computer Vision), 3+ years experience across Python, FastAPI, Edge AI, Agentic AI, and PCB Design.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img class="brand-logo logo-for-dark" src="assets/logo-light.png" alt="NN logo">
+        <img class="brand-logo logo-for-light" src="assets/logo-dark.png" alt="NN logo">
+        <span>← Back to Portfolio</span>
+      </a>
+      <div class="nav-actions">
+        <span class="cv-print-tip">Tip: Choose &ldquo;Save as PDF&rdquo; to keep clickable links</span>
+        <button type="button" class="btn btn-sm theme-toggle" data-theme-toggle aria-label="Toggle theme">
+          <span class="icon-to-dark">Dark</span>
+          <span class="icon-to-light">Light</span>
+        </button>
+        <a class="btn btn-sm" href="CV_Gamage_Nimesh_Nethsara.pdf" download>Download PDF</a>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="cv-sheet">
+      <!-- ==================== PAGE 1: Header (with QR), Professional Summary & Work Experience ==================== -->
+      <div class="cv-page">
+        <header class="cv-top">
+          <div class="cv-photo-wrap">
+            <img src="assets/avatar-cutout.png" alt="Portrait of Gamage Nimesh Nethsara">
+          </div>
+          <div class="cv-id">
+            <div class="cv-name-row">
+              <h1>Gamage Nimesh Nethsara</h1>
+              <img class="cv-logo logo-for-dark" src="assets/logo-light.png" alt="NN logo">
+              <img class="cv-logo logo-for-light" src="assets/logo-dark.png" alt="NN logo">
+            </div>
+            <p class="cv-role">Software Engineer - AI/ML, Computer Vision &amp; Embedded Systems</p>
+            <p class="cv-loc">Maharagama, Sri Lanka · AMIIESL · ECSL · Available Remote</p>
+            <div class="cv-links-stack">
+              <div class="cv-links">
+                <a href="mailto:nimeshnethsaraofficial@gmail.com">nimeshnethsaraofficial@gmail.com</a>
+                <span class="cv-sep" aria-hidden="true">|</span>
+                <a href="tel:+94782066082">+94 78 206 6082</a>
+              </div>
+              <div class="cv-links">
+                <a href="https://nimeshnethsara.github.io" target="_blank" rel="noopener"><strong>Portfolio:</strong> nimeshnethsara.github.io</a>
+                <span class="cv-sep" aria-hidden="true">|</span>
+                <a href="https://github.com/NimeshNethsara" target="_blank" rel="noopener"><strong>GitHub:</strong> github.com/NimeshNethsara</a>
+              </div>
+              <div class="cv-links">
+                <a href="https://www.linkedin.com/in/nimeshnethsaraofficial1" target="_blank" rel="noopener"><strong>LinkedIn:</strong> linkedin.com/in/nimeshnethsaraofficial1</a>
+              </div>
+            </div>
+          </div>
+          <div class="cv-right">
+            <a class="cv-qr-wrap" href="https://nimeshnethsara.github.io" target="_blank" rel="noopener" title="Open Live Portfolio & Demos">
+              <img class="cv-qr-img" src="assets/portfolio_qr.png" alt="QR code to Nimesh Nethsara Portfolio">
+              <span>Scan Portfolio</span>
+            </a>
+          </div>
+        </header>
+
+        <section class="cv-sec">
+          <h2>Professional Summary</h2>
+          <p class="cv-summary-text">
+            Results-driven Software Engineer (AI/ML) with <strong>3+ years of combined software and embedded electronics engineering experience</strong>
+            spanning real-time computer vision, clean-architecture Python/FastAPI backends, multi-agent AI platforms, and industrial multi-layer PCB design.
+            Specializes in translating complex AI models into dependable, low-footprint production systems—from curating large-scale custom datasets and
+            quantizing neural networks for CPU-only edge hardware to engineering offline-first distributed recognition architectures and deterministic
+            high-concurrency APIs. Combines strong first-principles software and hardware fundamentals with disciplined testing, CI/CD automation, and
+            full-lifecycle ownership from schematic or system specification through live enterprise deployment.
+          </p>
+        </section>
+
+        <section class="cv-sec" style="margin-bottom:0;">
+          <h2>Work Experience</h2>
+          <div class="cv-item">
+            <div class="cv-item-head">
+              <span class="cv-title-main">Software Engineer - AI &amp; Computer Vision</span>
+              <span class="cv-yr">Feb 2024 - Present</span>
+            </div>
+            <div class="cv-item-sub">E-Logic Lanka Pvt Ltd · Nugegoda, Sri Lanka</div>
+            <ul>
+              <li>Architected and deployed scalable multi-location, multi-camera Edge ANPR systems (Hexagonal Architecture, zero-SD-wear shared-memory ring buffers, hot-reload ROI/Trigger Zone UI, SQLite WAL outbox) sustaining ~600-790 MB RAM per 4-camera node on CPU-only hardware.</li>
+              <li>Built a 100% custom in-house OCR engine from scratch (zero 3rd-party APIs) by curating 50,000+ labeled plate images and quantizing dual-model OpenVINO INT8 and NCNN engines; actively deployed across <strong>10+ flagship Sri Lankan commercial sites</strong>: Havelock City, Shangri-La (OGF Mall, Hotel &amp; Residences), Colombo City Centre (CCC), Excel World, Lanka Hospitals, Nawaloka Hospital, Durdans Hospital, Aitken Spence Tower, Liberty by Scope Cinemas, and Lotus Tower.</li>
+              <li>Engineered an offline-first Edge-to-Cloud 1:N Face Recognition platform (FastAPI, PostgreSQL <code>pgvector</code>, ONNX Runtime, OC-SORT, React 19) featuring persistent unregistered visitor correlation, automated quality and liveness gating, 1-click enrollment with live edge sync, and specialized vector indexing architected for <strong>100,000+ individual faces at &lt;20 ms target lookup</strong>.</li>
+              <li>Established automated engineering quality gates across Python and TypeScript services using <code>pytest</code>, <code>mypy</code>, <code>ruff</code>, <code>import-linter</code>, Vitest, and Docker Compose.</li>
+            </ul>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-head">
+              <span class="cv-title-main">Trainee Electronic Engineer</span>
+              <span class="cv-yr">Feb 2023 - Feb 2024</span>
+            </div>
+            <div class="cv-item-sub">Aptinex Pvt Ltd · Colombo, Sri Lanka</div>
+            <ul>
+              <li>Designed and fabricated a 2-layer EAGLE dual-mode industrial Bluetooth cable-replacement transceiver (RN4678 BLE 5.0/SPP, MAX3232 RS-232, FT232R USB-UART) with auto-selecting 5V-to-3.3V power regulation and bench bring-up.</li>
+              <li>Architected a 5-sheet multi-board Altium Designer 4G air-quality telemetry PCB (ESP32-S2, SIM7600E-H 4G LTE/GNSS, dual PMS5003 particulate sensors, BME688, galvanic-isolated RS-485, W25N01G flash, DS3231M RTC) with isolated 230V AC / 12V DC rails and RF ground-via stitching.</li>
+              <li>Owned end-to-end schematic capture, SMD and through-hole copper routing, BOM review, manufacturing revisions, and hardware verification.</li>
+            </ul>
+          </div>
+        </section>
+
+        <footer class="cv-print-footer">
+          <span>Gamage Nimesh Nethsara · AI/ML &amp; Computer Vision Engineer</span>
+          <span><a href="https://nimeshnethsara.github.io" target="_blank" rel="noopener">nimeshnethsara.github.io</a> · Page 1 of 3</span>
+        </footer>
+      </div>
+
+      <!-- ==================== PAGE 2: Selected Independent & R&D Projects ==================== -->
+      <div class="cv-page">
+        <section class="cv-sec cv-sec-projects" style="margin-bottom:0;">
+          <h2>Selected Independent &amp; R&amp;D Projects</h2>
+          <p class="cv-projects-intro">
+            Commercial ANPR (10+ live sites), 1:N Face Recognition (100K+ target scale), and industrial PCB systems are detailed under Work Experience on Page 1. Full case studies and video demos for all 10 systems are available at <a href="https://nimeshnethsara.github.io" target="_blank" rel="noopener">nimeshnethsara.github.io</a>.
+          </p>
+
+          <div class="cv-proj">
+            <div class="cv-item-head">
+              <span class="cv-title-main">Vehicle Speed Estimation &amp; Live ANPR System <em class="cv-proj-role">| Roadside Traffic Analytics</em></span>
+              <span class="cv-yr">2025</span>
+            </div>
+            <div class="cv-proj-tags">Python · YOLO (v8/v11) · OpenVINO INT8 · ByteTrack · Next.js 15 · Express 5</div>
+            <ul>
+              <li>Built a radar-free speed and license plate monitoring system over standard 720p IP feeds using perspective-calibrated measurement zones and CPU-optimized OpenVINO INT8 inference.</li>
+              <li>Decoupled IP camera ingestion for deterministic offline replay verification and delivered a live Next.js 15 / Express 5 dashboard displaying per-vehicle km/h metrics and plate crops.</li>
+            </ul>
+          </div>
+
+          <div class="cv-proj">
+            <div class="cv-item-head">
+              <span class="cv-title-main">CareMate AI - Multi-Modal Pi 5 Family Care Appliance <em class="cv-proj-role">| Edge AI + Hardware + Mobile</em></span>
+              <span class="cv-yr">2025</span>
+            </div>
+            <div class="cv-proj-tags">Raspberry Pi 5 · YOLOv8 INT8 · LSTM (TFLite) · YAMNet · FastAPI · React Native</div>
+            <ul>
+              <li>Engineered a wall-mounted, privacy-first safety appliance combining real-time person tracking, LSTM action recognition, ONNX edge face ID, and YAMNet audio hazard detection on a 4GB Raspberry Pi 5.</li>
+              <li>Achieved 35 ms YOLOv8 and 10 ms YAMNet INT8 inference (-75% model footprint), 90-95%+ action accuracy, &gt;94% edge face ID, and &lt;2s mobile alerts for falls, screams, and breaking glass.</li>
+            </ul>
+          </div>
+
+          <div class="cv-proj">
+            <div class="cv-item-head">
+              <span class="cv-title-main">Multi-Tenant WhatsApp AI Agent Hub &amp; Async SDK <em class="cv-proj-role">| 4-Layer Agentic Platform</em></span>
+              <span class="cv-yr">2026</span>
+            </div>
+            <div class="cv-proj-tags">Python · FastAPI · LangGraph · Pydantic v2 · PostgreSQL · Meta Cloud API</div>
+            <ul>
+              <li>Architected a 4-layer multi-tenant WhatsApp platform pairing a zero-LLM-token JSON-LD catalog tool (~100-350 tokens/call) with a 5-language async LangGraph agent (EN/SI/TA/Singlish/Tanglish).</li>
+              <li>Built a zero-cost Meta Cloud API optimizer (burst debouncer, 80%+ quota-saving image collage, 24h/72h billing firewall), HTTP 409 Turn-Lock human handover via WebSockets, and 9 <code>pytest</code> / Playwright suites.</li>
+            </ul>
+          </div>
+
+          <div class="cv-proj">
+            <div class="cv-item-head">
+              <span class="cv-title-main">Declarative 3D Animated Storytelling Video Studio <em class="cv-proj-role">| Pipeline + Web UI</em></span>
+              <span class="cv-yr">2026</span>
+            </div>
+            <div class="cv-proj-tags">Python · Blender EEVEE · JSON Schema · NiceGUI · Edge-TTS · FFmpeg</div>
+            <ul>
+              <li>Created an automated pipeline converting ~60-line JSON storyboards into 9:16 3D animated videos with procedural 2-bone IK rigging, normalized GLB assets, and a NiceGUI control dashboard.</li>
+              <li>Added &lt;2s preflight QA gates to catch framing and schema defects before rendering, paired with broadcast-mastered (-16 dBFS) audio mixing and automated <code>pytest</code> verification.</li>
+            </ul>
+          </div>
+
+          <div class="cv-proj" style="margin-bottom:0;">
+            <div class="cv-item-head">
+              <span class="cv-title-main">AI Virtual PC &amp; Game Gesture Controllers <em class="cv-proj-role">| 2 Real-Time Webcam HCI Systems</em></span>
+              <span class="cv-yr">2023</span>
+            </div>
+            <div class="cv-proj-tags">Python · OpenCV · 21-Point Hand Landmarks · Dual-Hand CV · OS Input Automation</div>
+            <ul>
+              <li>Developed two CPU-only webcam HCI controllers translating live hand landmarks into touchless OS navigation (cursor, clicks, scroll, hotkeys) and low-latency motion game steering.</li>
+              <li>Implemented smoothing and hysteresis filtering to eliminate cursor jitter alongside configurable per-game key-binding profiles for responsive control without external sensors.</li>
+            </ul>
+          </div>
+        </section>
+
+        <footer class="cv-print-footer">
+          <span>Gamage Nimesh Nethsara · Selected Independent &amp; R&amp;D Projects</span>
+          <span><a href="https://nimeshnethsara.github.io" target="_blank" rel="noopener">nimeshnethsara.github.io</a> · Page 2 of 3</span>
+        </footer>
+      </div>
+
+      <!-- ==================== PAGE 3: Core Technical Skills, Engineering Workflow & Education ==================== -->
+      <div class="cv-page">
+        <section class="cv-sec">
+          <h2>Core Technical Skills</h2>
+          <dl class="cv-skill-list">
+            <div>
+              <dt>Languages</dt>
+              <dd>Python (3.10-3.12), C, C++, SQL, TypeScript, Mojo</dd>
+            </div>
+            <div>
+              <dt>Computer Vision &amp; Edge AI</dt>
+              <dd>PyTorch, OpenCV, YOLO (v8/v11), In-House OCR (50K+ Custom Dataset), ByteTrack, OC-SORT, LSTM / Pose HAR, OpenVINO INT8, ONNX Runtime, NCNN, Edge TPUs</dd>
+            </div>
+            <div>
+              <dt>Agentic AI &amp; LLMs</dt>
+              <dd>LangGraph, LangChain, RAG, Vector Search, Hugging Face, LLM Fine-Tuning, n8n, Meta WhatsApp Cloud API, Structured Tool Calling</dd>
+            </div>
+            <div>
+              <dt>Backend &amp; Architecture</dt>
+              <dd>FastAPI, Pydantic v2, Flask, Django, Hexagonal &amp; Layered Architecture, REST APIs, WebSockets, Async I/O (httpx), Outbox Pattern</dd>
+            </div>
+            <div>
+              <dt>Databases, Cloud &amp; QA</dt>
+              <dd>PostgreSQL (<code>pgvector</code>), MySQL, SQLite (WAL), Docker, Linux, AWS, Azure, Git/GitHub, CI/CD, <code>pytest</code>, <code>mypy</code>, <code>ruff</code>, <code>import-linter</code></dd>
+            </div>
+            <div>
+              <dt>Embedded, PCB &amp; Frontend</dt>
+              <dd>Raspberry Pi 5, ESP32-S2, Arduino, Altium Designer, EAGLE, EasyEDA, RS-232 / RS-485, 4G LTE/GNSS, BLE 5.0, React 19, Next.js 15, React Native</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="cv-sec">
+          <h2>Engineering Practice &amp; Delivery Discipline</h2>
+          <ul class="cv-practice-list">
+            <li><strong>First-Principles Mastery (Without AI Tools):</strong> Designs, implements, optimizes, and debugs Python, C/C++, real-time computer vision, SQL, FastAPI backends, and embedded hardware independently from scratch.</li>
+            <li><strong>Disciplined AI-Assisted Workflow:</strong> Leverages modern coding agents with senior engineering rigor—spec-driven architecture, tight context and token control, atomic Git PRs, and deterministic <code>pytest</code> / <code>mypy</code> / <code>ruff</code> CI/CD verification gates.</li>
+          </ul>
+        </section>
+
+        <section class="cv-sec" style="margin-bottom:0;">
+          <h2>Education &amp; Professional Memberships</h2>
+          <div class="cv-edu-block">
+            <div class="cv-edu-row">
+              <span class="cv-edu-main"><strong>B.Sc. (External) in Electronic &amp; Automation Technologies</strong></span>
+              <span class="cv-yr">2026</span>
+            </div>
+            <div class="cv-edu-inst">University of Colombo, Sri Lanka</div>
+          </div>
+          <div class="cv-edu-block">
+            <div class="cv-edu-row">
+              <span class="cv-edu-main"><strong>NDT Electronic &amp; Telecommunication Engineering</strong></span>
+              <span class="cv-yr">2024</span>
+            </div>
+            <div class="cv-edu-inst">University of Moratuwa, Sri Lanka</div>
+          </div>
+          <div class="cv-memberships-block">
+            <p><strong>Professional Memberships:</strong></p>
+            <ul>
+              <li>Associate Member (AMIIESL) - Institution of Incorporated Engineers, Sri Lanka</li>
+              <li>Registered Member - Engineering Council, Sri Lanka (ECSL)</li>
+            </ul>
+          </div>
+        </section>
+
+        <footer class="cv-print-footer">
+          <span>Gamage Nimesh Nethsara · Core Technical Skills &amp; Qualifications</span>
+          <span><a href="https://nimeshnethsara.github.io" target="_blank" rel="noopener">nimeshnethsara.github.io</a> · Page 3 of 3</span>
+        </footer>
+      </div>
+    </article>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
